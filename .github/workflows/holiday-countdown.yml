@@ -1,0 +1,36 @@
+name: Holiday Countdown
+
+on: push
+
+jobs:
+  countdown:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Wochentag und Tage bis Weihnachten ausgeben
+        env:
+          TZ: Europe/Berlin
+        run: |
+          today=$(date +%Y-%m-%d)
+          weekday=$(date +%u) # 1 = Montag, ..., 7 = Sonntag
+          year=$(date +%Y)
+
+          # Nach dem 24.12. wird bis zum naechsten Weihnachten gezaehlt.
+          if [ "$(date +%m%d)" -gt 1224 ]; then
+            year=$((year + 1))
+          fi
+
+          # Mittags rechnen, damit die Zeitumstellung das Ergebnis nicht verschiebt.
+          seconds=$(( $(date -d "$year-12-24 12:00" +%s) - $(date -d "$today 12:00" +%s) ))
+          x=$(( seconds / 86400 ))
+
+          echo "Heute ist der $today (Wochentag $weekday)."
+
+          case "$weekday" in
+            1) echo ":( Montag.... Aber nur noch $x Tage bis Weihnachten!" ;;
+            2) echo "Guten Morgen! Es sind noch $x Tage übrig bis Weihnachten!" ;;
+            3) echo "Halbzeit! Es sind noch $x Tage übrig bis Weihnachten!" ;;
+            4) echo "Die Woche ist nun fast geschafft! Und nur noch $x Tage bis Weihnachten!" ;;
+            5) echo "Deploy deine Arbeit und lass die CI/CD am Wochenende arbeiten! In nur $x Tagen ist Weihnachten! :)" ;;
+            *) echo "Genieß besser das Wochenende statt zu committen! Und bald die Ferien, in $x Tagen ist Weihnachten!" ;;
+          esac

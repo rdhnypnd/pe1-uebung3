@@ -1,0 +1,35 @@
+name: Java Build and Lint
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  build-and-lint:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Repository auschecken
+        uses: actions/checkout@v5
+
+      - name: Java installieren
+        uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - name: Java-Version ausgeben
+        run: java -version
+
+      - name: Urspruengliche NumberCalculator.java kompilieren
+        run: javac -d build/original original/NumberCalculator.java
+
+      - name: Verbesserte NumberCalculator.java kompilieren
+        run: javac -d build/improved NumberCalculator.java
+
+      - name: Linter auf urspruenglicher Version ausfuehren
+        run: bash linter/lint.sh original/NumberCalculator.java
+
+      - name: Linter auf verbesserter Version ausfuehren
+        run: bash linter/lint.sh NumberCalculator.java
