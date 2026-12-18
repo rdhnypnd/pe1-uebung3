@@ -1,0 +1,62 @@
+﻿2026-12-18T03:36:29.7876594Z Current runner version: '2.338.2'
+2026-12-18T03:36:29.7892926Z ##[group]Runner Image Provisioner
+2026-12-18T03:36:29.7893659Z Hosted Compute Agent
+2026-12-18T03:36:29.7894062Z Version: 20261111.635
+2026-12-18T03:36:29.7894433Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-18T03:36:29.7894846Z Build Date: 2026-11-11T01:49:01Z
+2026-12-18T03:36:29.7895262Z Worker ID: {25235d1a-4b5d-4ada-bdc4-f795ccdf79cc}
+2026-12-18T03:36:29.7895689Z Region: eastus2
+2026-12-18T03:36:29.7895990Z Cloud: Azure
+2026-12-18T03:36:29.7896474Z ##[endgroup]
+2026-12-18T03:36:29.7897238Z ##[group]Operating System
+2026-12-18T03:36:29.7897608Z Ubuntu
+2026-12-18T03:36:29.7897942Z 26.04.1
+2026-12-18T03:36:29.7898236Z LTS
+2026-12-18T03:36:29.7898582Z ##[endgroup]
+2026-12-18T03:36:29.7898891Z ##[group]Runner Image
+2026-12-18T03:36:29.7899255Z Image: ubuntu-26.04
+2026-12-18T03:36:29.7899612Z Version: 20261129.15.1
+2026-12-18T03:36:29.7900327Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+2026-12-18T03:36:29.7901147Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+2026-12-18T03:36:29.7901683Z ##[endgroup]
+2026-12-18T03:36:29.7902394Z ##[group]GITHUB_TOKEN Permissions
+2026-12-18T03:36:29.7904139Z Contents: read
+2026-12-18T03:36:29.7904485Z Metadata: read
+2026-12-18T03:36:29.7904809Z Packages: read
+2026-12-18T03:36:29.7905192Z ##[endgroup]
+2026-12-18T03:36:29.7906566Z Secret source: Actions
+2026-12-18T03:36:29.7907133Z Cache mode: write
+2026-12-18T03:36:29.7907588Z Prepare workflow directory
+2026-12-18T03:36:29.8131383Z Prepare all required actions
+2026-12-18T03:36:29.8215382Z Complete job name: countdown
+2026-12-18T03:36:29.8923818Z ##[group]Run today=$(date +%Y-%m-%d)
+2026-12-18T03:36:29.8924353Z [36;1mtoday=$(date +%Y-%m-%d)[0m
+2026-12-18T03:36:29.8924868Z [36;1mweekday=$(date +%u) # 1 = Montag, ..., 7 = Sonntag[0m
+2026-12-18T03:36:29.8925385Z [36;1myear=$(date +%Y)[0m
+2026-12-18T03:36:29.8925730Z [36;1m[0m
+2026-12-18T03:36:29.8926120Z [36;1m# Nach dem 24.12. wird bis zum naechsten Weihnachten gezaehlt.[0m
+2026-12-18T03:36:29.8926629Z [36;1mif [ "$(date +%m%d)" -gt 1224 ]; then[0m
+2026-12-18T03:36:29.8927012Z [36;1m  year=$((year + 1))[0m
+2026-12-18T03:36:29.8927367Z [36;1mfi[0m
+2026-12-18T03:36:29.8927702Z [36;1m[0m
+2026-12-18T03:36:29.8928115Z [36;1m# Mittags rechnen, damit die Zeitumstellung das Ergebnis nicht verschiebt.[0m
+2026-12-18T03:36:29.8928767Z [36;1mseconds=$(( $(date -d "$year-12-24 12:00" +%s) - $(date -d "$today 12:00" +%s) ))[0m
+2026-12-18T03:36:29.8929251Z [36;1mx=$(( seconds / 86400 ))[0m
+2026-12-18T03:36:29.8929648Z [36;1m[0m
+2026-12-18T03:36:29.8930071Z [36;1mecho "Heute ist der $today (Wochentag $weekday)."[0m
+2026-12-18T03:36:29.8930505Z [36;1m[0m
+2026-12-18T03:36:29.8930909Z [36;1mcase "$weekday" in[0m
+2026-12-18T03:36:29.8931338Z [36;1m  1) echo ":( Montag.... Aber nur noch $x Tage bis Weihnachten!" ;;[0m
+2026-12-18T03:36:29.8931951Z [36;1m  2) echo "Guten Morgen! Es sind noch $x Tage übrig bis Weihnachten!" ;;[0m
+2026-12-18T03:36:29.8932507Z [36;1m  3) echo "Halbzeit! Es sind noch $x Tage übrig bis Weihnachten!" ;;[0m
+2026-12-18T03:36:29.8933143Z [36;1m  4) echo "Die Woche ist nun fast geschafft! Und nur noch $x Tage bis Weihnachten!" ;;[0m
+2026-12-18T03:36:29.8933996Z [36;1m  5) echo "Deploy deine Arbeit und lass die CI/CD am Wochenende arbeiten! In nur $x Tagen ist Weihnachten! :)" ;;[0m
+2026-12-18T03:36:29.8934800Z [36;1m  *) echo "Genieß besser das Wochenende statt zu committen! Und bald die Ferien, in $x Tagen ist Weihnachten!" ;;[0m
+2026-12-18T03:36:29.8935441Z [36;1mesac[0m
+2026-12-18T03:36:29.9174179Z shell: /usr/bin/bash -e {0}
+2026-12-18T03:36:29.9174997Z env:
+2026-12-18T03:36:29.9175301Z   TZ: Europe/Berlin
+2026-12-18T03:36:29.9175605Z ##[endgroup]
+2026-12-18T03:36:29.9471236Z Heute ist der 2026-12-18 (Wochentag 5).
+2026-12-18T03:36:29.9471865Z Deploy deine Arbeit und lass die CI/CD am Wochenende arbeiten! In nur 6 Tagen ist Weihnachten! :)
+2026-12-18T03:36:29.9627372Z Cleaning up orphan processes

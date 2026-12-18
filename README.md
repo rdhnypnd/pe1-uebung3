@@ -11,7 +11,11 @@ Nico Puhalj (st188435)
 | `linter/lint.sh` | 3.3 | Linter in Bash |
 | `.github/workflows/java-lint.yml` | 3.4 | Workflow: Java installieren, kompilieren, Linter ausführen |
 | `.github/workflows/holiday-countdown.yml` | 3.5 | Workflow: Wochentag und Tage bis Weihnachten |
-| `abgabe/` | 3.4, 3.5 | Workflow-Logs und Screenshots der Runs auf github.com |
+| `abgabe/java-lint-*` | 3.4 | Workflow-Log (ZIP und Text) und Screenshot des Runs auf github.com |
+| `abgabe/holiday-countdown-*` | 3.5 | Workflow-Log (ZIP und Text) und Screenshot des Runs auf github.com |
+
+Die Workflows wurden auf github.com getestet (<https://github.com/rdhnypnd/pe1-uebung3>), weil das
+TIK-GitHub keine Actions ausführt.
 
 ## Linter (Aufgabe 3.3)
 

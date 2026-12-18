@@ -1,0 +1,205 @@
+﻿2026-12-18T03:36:34.9696267Z Current runner version: '2.338.2'
+2026-12-18T03:36:34.9732375Z ##[group]Runner Image Provisioner
+2026-12-18T03:36:34.9733694Z Hosted Compute Agent
+2026-12-18T03:36:34.9735084Z Version: 20261207.648
+2026-12-18T03:36:34.9736240Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+2026-12-18T03:36:34.9737644Z Build Date: 2026-12-07T12:11:09Z
+2026-12-18T03:36:34.9738852Z Worker ID: {a500797c-85db-43aa-888f-5d26b2d98061}
+2026-12-18T03:36:34.9740172Z Region: eastus2
+2026-12-18T03:36:34.9741199Z Cloud: Azure
+2026-12-18T03:36:34.9742122Z ##[endgroup]
+2026-12-18T03:36:34.9744564Z ##[group]Operating System
+2026-12-18T03:36:34.9745913Z Ubuntu
+2026-12-18T03:36:34.9746975Z 26.04.1
+2026-12-18T03:36:34.9747923Z LTS
+2026-12-18T03:36:34.9748969Z ##[endgroup]
+2026-12-18T03:36:34.9749951Z ##[group]Runner Image
+2026-12-18T03:36:34.9751100Z Image: ubuntu-26.04
+2026-12-18T03:36:34.9752114Z Version: 20261214.36.1
+2026-12-18T03:36:34.9754445Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261214.36/images/ubuntu/Ubuntu2604-Readme.md
+2026-12-18T03:36:34.9757432Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261214.36
+2026-12-18T03:36:34.9759858Z ##[endgroup]
+2026-12-18T03:36:34.9762051Z ##[group]GITHUB_TOKEN Permissions
+2026-12-18T03:36:34.9765267Z Contents: read
+2026-12-18T03:36:34.9766254Z Metadata: read
+2026-12-18T03:36:34.9767357Z Packages: read
+2026-12-18T03:36:34.9768436Z ##[endgroup]
+2026-12-18T03:36:34.9771617Z Secret source: Actions
+2026-12-18T03:36:34.9773194Z Cache mode: write
+2026-12-18T03:36:34.9775045Z Prepare workflow directory
+2026-12-18T03:36:35.0281344Z Prepare all required actions
+2026-12-18T03:36:35.0390060Z Getting action download info
+2026-12-18T03:36:35.3204261Z Download action repository 'actions/checkout@v5' (SHA:fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09)
+2026-12-18T03:36:35.4490565Z Download action repository 'actions/setup-java@v5' (SHA:b6effb05e454b25005698d916606bdc6ffcbf961)
+2026-12-18T03:36:35.7654536Z Complete job name: build-and-lint
+2026-12-18T03:36:35.8536173Z ##[group]Run actions/checkout@v5
+2026-12-18T03:36:35.8537066Z with:
+2026-12-18T03:36:35.8537544Z   repository: rdhnypnd/pe1-uebung3
+2026-12-18T03:36:35.8541172Z   token: ***
+2026-12-18T03:36:35.8541631Z   ssh-strict: true
+2026-12-18T03:36:35.8542082Z   ssh-user: git
+2026-12-18T03:36:35.8542536Z   persist-credentials: true
+2026-12-18T03:36:35.8543065Z   clean: true
+2026-12-18T03:36:35.8543536Z   sparse-checkout-cone-mode: true
+2026-12-18T03:36:35.8544079Z   fetch-depth: 1
+2026-12-18T03:36:35.8544523Z   fetch-tags: false
+2026-12-18T03:36:35.8545150Z   show-progress: true
+2026-12-18T03:36:35.8545627Z   lfs: false
+2026-12-18T03:36:35.8546066Z   submodules: false
+2026-12-18T03:36:35.8546539Z   set-safe-directory: true
+2026-12-18T03:36:35.8547060Z   allow-unsafe-pr-checkout: false
+2026-12-18T03:36:35.8547837Z ##[endgroup]
+2026-12-18T03:36:35.9616276Z Syncing repository: rdhnypnd/pe1-uebung3
+2026-12-18T03:36:35.9619089Z ##[group]Getting Git version info
+2026-12-18T03:36:35.9620486Z Working directory is '/home/runner/work/pe1-uebung3/pe1-uebung3'
+2026-12-18T03:36:35.9636039Z [command]/usr/bin/git version
+2026-12-18T03:36:35.9694938Z git version 2.56.1
+2026-12-18T03:36:35.9732789Z ##[endgroup]
+2026-12-18T03:36:35.9765222Z Temporarily overriding HOME='/home/runner/work/_temp/8244626f-cfe1-408a-bdda-5f9bd0f28958' before making global git config changes
+2026-12-18T03:36:35.9786798Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-18T03:36:35.9788974Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/pe1-uebung3/pe1-uebung3
+2026-12-18T03:36:35.9890372Z Deleting the contents of '/home/runner/work/pe1-uebung3/pe1-uebung3'
+2026-12-18T03:36:35.9895497Z ##[group]Initializing the repository
+2026-12-18T03:36:35.9897410Z [command]/usr/bin/git init /home/runner/work/pe1-uebung3/pe1-uebung3
+2026-12-18T03:36:36.0032199Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-18T03:36:36.0036161Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-18T03:36:36.0037712Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-18T03:36:36.0038664Z hint: call:
+2026-12-18T03:36:36.0039252Z hint:
+2026-12-18T03:36:36.0039962Z hint: 	git config --global init.defaultBranch <name>
+2026-12-18T03:36:36.0040764Z hint:
+2026-12-18T03:36:36.0041510Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-18T03:36:36.0042603Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-18T03:36:36.0043508Z hint:
+2026-12-18T03:36:36.0044100Z hint: 	git branch -m <name>
+2026-12-18T03:36:36.0045066Z hint:
+2026-12-18T03:36:36.0046641Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-18T03:36:36.0049012Z Initialized empty Git repository in /home/runner/work/pe1-uebung3/pe1-uebung3/.git/
+2026-12-18T03:36:36.0062096Z [command]/usr/bin/git remote add origin https://github.com/rdhnypnd/pe1-uebung3
+2026-12-18T03:36:36.0162554Z ##[endgroup]
+2026-12-18T03:36:36.0164168Z ##[group]Disabling automatic garbage collection
+2026-12-18T03:36:36.0183505Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-18T03:36:36.0258632Z ##[endgroup]
+2026-12-18T03:36:36.0259471Z ##[group]Setting up auth
+2026-12-18T03:36:36.0275084Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-18T03:36:36.0333731Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-18T03:36:36.0918113Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-18T03:36:36.0953413Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-18T03:36:36.1228212Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-18T03:36:36.1266223Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-18T03:36:36.1539654Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-18T03:36:36.1580955Z ##[endgroup]
+2026-12-18T03:36:36.1581948Z ##[group]Fetching the repository
+2026-12-18T03:36:36.1591402Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +3b006de6fa13a2444a2ce1b2a8cb5569ac3a80df:refs/remotes/origin/main
+2026-12-18T03:36:36.3701260Z From https://github.com/rdhnypnd/pe1-uebung3
+2026-12-18T03:36:36.3702628Z  * [new ref]         3b006de6fa13a2444a2ce1b2a8cb5569ac3a80df -> origin/main
+2026-12-18T03:36:36.3709234Z ##[endgroup]
+2026-12-18T03:36:36.3711260Z ##[group]Determining the checkout info
+2026-12-18T03:36:36.3713293Z ##[endgroup]
+2026-12-18T03:36:36.3725981Z [command]/usr/bin/git sparse-checkout disable
+2026-12-18T03:36:36.3784539Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-18T03:36:36.3825333Z ##[group]Checking out the ref
+2026-12-18T03:36:36.3840235Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+2026-12-18T03:36:36.3912063Z Switched to a new branch 'main'
+2026-12-18T03:36:36.3917267Z branch 'main' set up to track 'origin/main'.
+2026-12-18T03:36:36.3924196Z ##[endgroup]
+2026-12-18T03:36:36.3972671Z [command]/usr/bin/git log -1 --format=%H
+2026-12-18T03:36:36.3999686Z 3b006de6fa13a2444a2ce1b2a8cb5569ac3a80df
+2026-12-18T03:36:36.4422572Z ##[group]Run actions/setup-java@v5
+2026-12-18T03:36:36.4423412Z with:
+2026-12-18T03:36:36.4423917Z   distribution: temurin
+2026-12-18T03:36:36.4424553Z   java-version: 21
+2026-12-18T03:36:36.4425291Z   java-package: jdk
+2026-12-18T03:36:36.4425888Z   check-latest: false
+2026-12-18T03:36:36.4426487Z   set-default: true
+2026-12-18T03:36:36.4427301Z   verify-signature: false
+2026-12-18T03:36:36.4427960Z   server-id: github
+2026-12-18T03:36:36.4428553Z   server-username: GITHUB_ACTOR
+2026-12-18T03:36:36.4429306Z   server-password: GITHUB_TOKEN
+2026-12-18T03:36:36.4430038Z   overwrite-settings: true
+2026-12-18T03:36:36.4430698Z   job-status: success
+2026-12-18T03:36:36.4439256Z   token: ***
+2026-12-18T03:36:36.4439855Z   show-download-progress: false
+2026-12-18T03:36:36.4440581Z ##[endgroup]
+2026-12-18T03:36:36.6129656Z ##[group]Installed distributions
+2026-12-18T03:36:36.6318111Z Resolved Java 21.0.13+2 from tool-cache
+2026-12-18T03:36:36.6319521Z Setting Java 21.0.13+2 as the default
+2026-12-18T03:36:36.6330711Z Creating toolchains.xml for JDK version 21 from temurin
+2026-12-18T03:36:36.6411000Z Writing to /home/runner/.m2/toolchains.xml
+2026-12-18T03:36:36.6412477Z 
+2026-12-18T03:36:36.6413074Z Java configuration:
+2026-12-18T03:36:36.6414503Z   Distribution: temurin
+2026-12-18T03:36:36.6416259Z   Version: 21.0.13+2
+2026-12-18T03:36:36.6418336Z   Path: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
+2026-12-18T03:36:36.6420162Z 
+2026-12-18T03:36:36.6421599Z ##[endgroup]
+2026-12-18T03:36:36.6460089Z Creating settings.xml with server-id: github
+2026-12-18T03:36:36.6461974Z Writing to /home/runner/.m2/settings.xml
+2026-12-18T03:36:36.6465417Z Configured MAVEN_ARGS to include -ntp to suppress Maven transfer progress logs. Set 'show-download-progress: true' to keep the download progress output.
+2026-12-18T03:36:36.6693886Z ##[group]Run java -version
+2026-12-18T03:36:36.6696128Z [36;1mjava -version[0m
+2026-12-18T03:36:36.6755385Z shell: /usr/bin/bash -e {0}
+2026-12-18T03:36:36.6757302Z env:
+2026-12-18T03:36:36.6759475Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
+2026-12-18T03:36:36.6763567Z   JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
+2026-12-18T03:36:36.6767091Z   MAVEN_ARGS: -ntp
+2026-12-18T03:36:36.6768772Z ##[endgroup]
+2026-12-18T03:36:37.8926546Z openjdk version "21.0.13.1" 2026-11-17 LTS
+2026-12-18T03:36:37.8927838Z OpenJDK Runtime Environment Temurin-21.0.13.1+2 (build 21.0.13.1+2-LTS)
+2026-12-18T03:36:37.8928803Z OpenJDK 64-Bit Server VM Temurin-21.0.13.1+2 (build 21.0.13.1+2-LTS, mixed mode, sharing)
+2026-12-18T03:36:37.9257685Z ##[group]Run javac -d build/original original/NumberCalculator.java
+2026-12-18T03:36:37.9258324Z [36;1mjavac -d build/original original/NumberCalculator.java[0m
+2026-12-18T03:36:37.9297422Z shell: /usr/bin/bash -e {0}
+2026-12-18T03:36:37.9297742Z env:
+2026-12-18T03:36:37.9298107Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
+2026-12-18T03:36:37.9298681Z   JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
+2026-12-18T03:36:37.9299134Z   MAVEN_ARGS: -ntp
+2026-12-18T03:36:37.9299403Z ##[endgroup]
+2026-12-18T03:36:39.8750029Z ##[group]Run javac -d build/improved NumberCalculator.java
+2026-12-18T03:36:39.8750526Z [36;1mjavac -d build/improved NumberCalculator.java[0m
+2026-12-18T03:36:39.8787898Z shell: /usr/bin/bash -e {0}
+2026-12-18T03:36:39.8788202Z env:
+2026-12-18T03:36:39.8788540Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
+2026-12-18T03:36:39.8789066Z   JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
+2026-12-18T03:36:39.8789468Z   MAVEN_ARGS: -ntp
+2026-12-18T03:36:39.8789680Z ##[endgroup]
+2026-12-18T03:36:40.4581298Z ##[group]Run bash linter/lint.sh original/NumberCalculator.java
+2026-12-18T03:36:40.4581812Z [36;1mbash linter/lint.sh original/NumberCalculator.java[0m
+2026-12-18T03:36:40.4618981Z shell: /usr/bin/bash -e {0}
+2026-12-18T03:36:40.4619243Z env:
+2026-12-18T03:36:40.4619565Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
+2026-12-18T03:36:40.4620083Z   JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
+2026-12-18T03:36:40.4620491Z   MAVEN_ARGS: -ntp
+2026-12-18T03:36:40.4620708Z ##[endgroup]
+2026-12-18T03:36:40.4841545Z Zeilen: 26
+2026-12-18T03:36:40.4841904Z Methoden: 2
+2026-12-18T03:36:40.4842793Z System.out.println Vorkommen: 2
+2026-12-18T03:36:40.4843809Z Verstöße gegen Formatierungsrichtlinie (2): 5
+2026-12-18T03:36:40.4875283Z ##[group]Run bash linter/lint.sh NumberCalculator.java
+2026-12-18T03:36:40.4875752Z [36;1mbash linter/lint.sh NumberCalculator.java[0m
+2026-12-18T03:36:40.4911897Z shell: /usr/bin/bash -e {0}
+2026-12-18T03:36:40.4912164Z env:
+2026-12-18T03:36:40.4912477Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
+2026-12-18T03:36:40.4912990Z   JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
+2026-12-18T03:36:40.4913396Z   MAVEN_ARGS: -ntp
+2026-12-18T03:36:40.4913605Z ##[endgroup]
+2026-12-18T03:36:40.5124112Z Zeilen: 26
+2026-12-18T03:36:40.5124488Z Methoden: 2
+2026-12-18T03:36:40.5125126Z System.out.println Vorkommen: 2
+2026-12-18T03:36:40.5125797Z Verstöße gegen Formatierungsrichtlinie (2): 0
+2026-12-18T03:36:40.5273616Z Post job cleanup.
+2026-12-18T03:36:40.6862713Z Post job cleanup.
+2026-12-18T03:36:40.7811872Z [command]/usr/bin/git version
+2026-12-18T03:36:40.7856756Z git version 2.56.1
+2026-12-18T03:36:40.7899602Z Temporarily overriding HOME='/home/runner/work/_temp/0b2f7cf7-d8b0-4ca6-9ee3-393e2bc481d3' before making global git config changes
+2026-12-18T03:36:40.7901593Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-18T03:36:40.7905508Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/pe1-uebung3/pe1-uebung3
+2026-12-18T03:36:40.7949068Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-18T03:36:40.7988302Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-18T03:36:40.8307887Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-18T03:36:40.8343185Z http.https://github.com/.extraheader
+2026-12-18T03:36:40.8357097Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-18T03:36:40.8405378Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-18T03:36:40.8775967Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-18T03:36:40.8846927Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-18T03:36:40.9317564Z Cleaning up orphan processes
